@@ -207,7 +207,7 @@ dependencies = [
 
 [[package]]
 name = "ankiview"
-version = "1.4.1"
+version = "1.5.0"
 dependencies = [
  "anki",
  "anyhow",
